@@ -1,16 +1,9 @@
 [
   {
-    "title": "韩国“亚洲最大”GW 级数据中心动工，消息称 Anthropic 有意租赁",
-    "summary": "IT之家 11 月 30 日消息，据韩联社当地时间 28 日报道，该国财阀 GS Group 同日在江原道东海市举行了“东海 GS AI 数据中心开工仪式”。这是韩国“三大超级项目”计划下首个动工的 GW 级数据中心，号称“亚洲最大”。韩国",
-    "link": "https://www.ithome.com/1/034/465.htm",
-    "published": "Mon, 30 Nov 2026 07:40:15 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "安森美携手长城电源，共同开发面向下一代 AI 数据中心的先进电源解决方案",
-    "summary": "IT之家 11 月 30 日消息，半导体企业 onsemi（安森美）今日宣布与长城电源 (Great Wall Power) 开展技术合作，两家企业将共同开发面向下一代 AI 数据中心的先进电源解决方案。这份合作关系将聚焦 AI 服务器电源",
-    "link": "https://www.ithome.com/1/034/406.htm",
-    "published": "Mon, 30 Nov 2026 06:00:27 GMT",
+    "title": "国产算力换挡提速：DeepSeek 开源生产级昇腾推理代码，实现全球第一梯队低延迟和经济性",
+    "summary": "IT之家 12 月 1 日消息，DeepSeek 今日宣布，正式开源 DeepInfer 在华为昇腾平台上的生产级推理代码。本次开源版本系统性地优化了核心算子、通信与内存管理、推理流程与任务调度等。DeepSeek 官方表示，基于本次已完成",
+    "link": "https://www.ithome.com/1/035/314.htm",
+    "published": "Tue, 01 Dec 2026 12:35:48 GMT",
     "source": "IT之家"
   }
 ]
