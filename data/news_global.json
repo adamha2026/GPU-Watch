@@ -1,37 +1,16 @@
 [
   {
-    "title": "韩国 NHN Cloud 光州数据中心遭入侵，涉英伟达 GPU 驱动程序漏洞",
-    "summary": "IT之家 12 月 7 日消息，据韩联社报道，韩国云服务提供商 NHN Cloud 昨日（6 日）发布公告，确认云服务发生因外部人员未经授权访问及植入恶意代码而导致的安全事件。NHN Cloud 方面称，首次入侵尝试发生在 11 月 29 ",
-    "link": "https://www.ithome.com/1/038/078.htm",
-    "published": "Mon, 07 Dec 2026 07:57:17 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "MiniMax 创始人闫俊杰：M4 模型内部自评 50 分，强化学习算力占比将提升至 50%",
-    "summary": "IT之家 12 月 7 日消息，12 月 6 日，2026 MiniMax 伙伴日在上海举办，MiniMax 创始人闫俊杰发表题为「Dare to Dream, Build in the Open」的主旨分享，会上介绍了 M4 语言模型与 ",
-    "link": "https://www.ithome.com/1/038/002.htm",
-    "published": "Mon, 07 Dec 2026 07:03:27 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "阿里云灵骏真武 M890 超节点新增宁夏中卫可用区，单集群可达 10 万卡规模",
-    "summary": "IT之家 12 月 7 日消息，阿里云今日宣布，阿里云灵骏真武 M890 超节点实例新增中卫（位于宁夏回族自治区）可用区，采用平头哥自研 GPU 真武 M890，单集群可达 10 万卡规模，即日起企业可在云上直接调用。IT之家获悉，这是该实",
-    "link": "https://www.ithome.com/1/037/966.htm",
-    "published": "Mon, 07 Dec 2026 06:32:31 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "数据中心融资与审批承压，研究称 AI 新云厂商资本开支预期下调四成",
-    "summary": "IT之家 12 月 7 日消息，彭博行业研究最新分析显示，为微软、Meta、Anthropic 等科技巨头提供人工智能算力的新兴云算力企业，到 2030 年的总支出预计将较此前预期缩减约四成，背后原因是数据中心在融资、审批和建设环节接连遭遇",
-    "link": "https://www.ithome.com/1/037/958.htm",
-    "published": "Mon, 07 Dec 2026 06:28:27 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "算力价格跌了，但是没有见顶，只有分层",
+    "title": "国产大模型，榨干每一滴算力",
     "summary": "",
-    "link": "https://www.huxiu.com/article/4911444.html?f=rss",
-    "published": "Mon, 07 Dec 2026 11:54:52 +0800",
+    "link": "https://www.huxiu.com/article/4911807.html?f=rss",
+    "published": "Tue, 08 Dec 2026 15:16:06 +0800",
     "source": "虎嗅"
+  },
+  {
+    "title": "宁夏银川探路算力词元化交易",
+    "summary": "中新网银川12月8日电 (记者 李佩珊)12月8日，宁夏银川市词元运营服务平台上线次日，银川AIGC数字文化产业基地工位上几乎没空位，几个团队正围着电脑赶制新片，一部AI漫剧已经进入最后的合成阶段。这样的片子，6人的团队7天就能做完一部，单",
+    "link": "https://www.chinanews.com.cn/cj/2026/12-08/10744999.shtml",
+    "published": "Tue, 8 Dec 2026 17:38:40 +0800",
+    "source": "中新网财经新闻"
   }
 ]
