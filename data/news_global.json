@@ -1,44 +1,16 @@
 [
   {
-    "title": "国内首款光追显卡来了！摩尔线程 MDC 2026 将发布下一代桌面 GPU",
-    "summary": "IT之家 12 月 25 日消息，摩尔线程近日接连发布两张产品预热海报，为将于 12 月 29 日至 30 日在北京举行的 MUSA 开发者大会（MDC 2026）进行预热。第一张海报以“不识____真面目，只缘硬核在其中”为题，指向新一代",
-    "link": "https://www.ithome.com/1/047/448.htm",
-    "published": "Fri, 25 Dec 2026 06:29:33 GMT",
+    "title": "工信部：将积极推进 6G 创新发展，开展电信资费方案清理规范专项，深化骚扰电话整治",
+    "summary": "IT之家 12 月 26 日消息，据工信微报，12 月 25 日至 26 日，全国工业和信息化工作会议在京召开。会议强调，2027 年，要持续推进信息通信业高质量发展。加快建设新一代通信网，积极推进 6G 创新发展，建设超大规模智算集群。制",
+    "link": "https://www.ithome.com/1/047/818.htm",
+    "published": "Sat, 26 Dec 2026 03:15:03 GMT",
     "source": "IT之家"
   },
   {
-    "title": "铭凡预热 AI 6000 半高单槽算力卡：240 TOPS 算力，96GB 内存",
-    "summary": "IT之家 12 月 25 日消息，MINISFORUM（铭凡）在其 CES 2027 预热中展示了一款 PCIe AIC 形态的算力卡。该产品型号为 \"AI 6000\"，采用半高 (HH) 单槽设计，具备 240 TOPS 整数 AI 算力",
-    "link": "https://www.ithome.com/1/047/337.htm",
-    "published": "Fri, 25 Dec 2026 03:21:22 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "国家算力互联互通区域（福建）节点启动试运行：已接入 15 个算力中心、汇聚智能算力 3.8EFLOPS",
-    "summary": "IT之家 12 月 25 日消息，据福建省人民政府办公厅旗下“中国福建”公众号，国家算力互联互通区域（福建）节点于 12 月 23 日在福建省“人工智能 + 信息通信”创新发展交流活动上正式启动试运行。据介绍，国家算力互联互通区域（福建）节",
-    "link": "https://www.ithome.com/1/047/306.htm",
-    "published": "Fri, 25 Dec 2026 02:16:25 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "不挑显卡：英特尔光追降噪 OIDN 3.0 开测，计划明年支持 AMD / 英伟达 GPU",
-    "summary": "IT之家 12 月 25 日消息，英特尔首席工程师阿提拉 · 阿弗拉（Attila Áfra）昨日（12 月 24 日）在 X 平台发布推文，宣布推出开源光线追踪降噪库 Open Image Denoise 3.0（以下简称 OIDN 3）",
-    "link": "https://www.ithome.com/1/047/305.htm",
-    "published": "Fri, 25 Dec 2026 02:12:54 GMT",
-    "source": "IT之家"
-  },
-  {
-    "title": "网络安全就是AI 的下一个算力",
+    "title": "带着三个AI“搭子”，他在一块GPU上让大模型学会自我进化",
     "summary": "",
-    "link": "https://www.huxiu.com/article/4916864.html?f=rss",
-    "published": "Fri, 25 Dec 2026 11:13:06 +0800",
-    "source": "虎嗅"
-  },
-  {
-    "title": "芯片出口管制，反噬美国AI芯片产业。法案限制了什么？",
-    "summary": "法案对AI硬件的影响，总统的态度",
-    "link": "https://www.huxiu.com/article/4916485.html?f=rss",
-    "published": "Fri, 25 Dec 2026 11:10:00 +0800",
+    "link": "https://www.huxiu.com/article/4917192.html?f=rss",
+    "published": "Sat, 26 Dec 2026 12:54:37 +0800",
     "source": "虎嗅"
   }
 ]
